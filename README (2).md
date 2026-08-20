@@ -14,7 +14,7 @@ Le notebook part des bases (qu'est-ce qu'un filtre, qu'est-ce qu'une convolution
 ## 🗂️ Structure attendue du dataset
 
 ```
-dataset/
+datasets/
 ├── villager/
 │   ├── img1.png
 │   ├── img2.png
@@ -25,8 +25,8 @@ dataset/
     └── ...
 ```
 
-- Sur **Google Colab** : compresse ce dossier en `dataset.zip` et upload-le quand le notebook te le demande.
-- En **local** : place le dossier `dataset/` à côté du notebook (le chemin `./dataset` est déjà configuré).
+- Sur **Google Colab** : compresse ce dossier en `datasets.zip` et upload-le quand le notebook te le demande.
+- En **local** : place le dossier `datasets/` à côté du notebook (le chemin `./datasets` est déjà configuré).
 
 > 💡 Plus tu as d'images variées (angles, distances, éclairages, arrière-plans différents), meilleur sera le modèle. En dessous d'une vingtaine d'images par classe, attends-toi à un fort risque de sur-apprentissage (voir section Limites).
 
