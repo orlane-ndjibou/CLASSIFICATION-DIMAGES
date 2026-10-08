@@ -48,13 +48,13 @@ datasets/
 
 1. Ouvre le notebook dans **Google Colab** (recommandé) ou Jupyter local.
 2. Exécute les cellules dans l'ordre — chaque section dépend de la précédente (le modèle doit être entraîné avant la section 5, par exemple).
-3. Quand demandé, upload ton `dataset.zip` (Colab) ou vérifie le chemin local (`./dataset`).
+3. Quand c'est demandé, upload ton `dataset.zip` (Colab) ou vérifie le chemin local (`./dataset`).
 4. À la fin de la section 4, tu peux uploader une image de test pour voir la prédiction du modèle.
 
 ## ⚠️ Limites connues
 
 - **Le modèle ne connaît que 2 classes.** Face à une image qui n'est ni un villageois ni un zombie, il répondra quand même l'une des deux — le seuil de confiance (`CONFIDENCE_THRESHOLD`) atténue ça mais ne le résout pas complètement. Une vraie solution demanderait une 3ᵉ classe `autre` avec des exemples variés.
-- **Petit dataset = risque de sur-apprentissage.** Si les courbes train/validation divergent fortement, ou si le modèle se trompe souvent sur de nouvelles images, la cause la plus probable est un dataset trop petit ou trop peu varié. Les pistes déjà en place (data augmentation, dropout, early stopping) aident, mais rien ne remplace plus de données. Pour aller plus loin, le **transfer learning** (partir d'un modèle pré-entraîné comme MobileNetV2) serait l'étape suivante logique.
+- **Petit dataset = risque de surapprentissage.** Si les courbes train/validation divergent fortement, ou si le modèle se trompe souvent sur de nouvelles images, la cause la plus probable est un dataset trop petit ou trop peu varié. Les pistes déjà en place (data augmentation, dropout, early stopping) aident, mais rien ne remplace plus de données. Pour aller plus loin, le **transfer learning** (partir d'un modèle pré-entraîné comme MobileNetV2) serait l'étape suivante logique.
 
 ## 🛠️ Dépendances
 
@@ -68,4 +68,4 @@ scipy
 
 ## 📝 Licence des assets
 
-Ce projet n'inclut ni ne télécharge automatiquement d'images ou de textures Minecraft (propriété de Mojang/Microsoft). Le dataset d'entraînement est à constituer soi-même à partir de ses propres captures d'écran.
+Ce projet n'inclut ni ne télécharge automatiquement d'images ou de textures Minecraft (propriété de Mojang/Microsoft). Le dataset d'entraînement est à constituer soi-même à partir de ses propres captures d'écran ou téléchargement sur des sites tels que Pinterest 
